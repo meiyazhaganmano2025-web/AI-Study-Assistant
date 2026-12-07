@@ -4,12 +4,12 @@
   "description": "AI Powered Study Assistant using Groq API",
   "main": "server.js",
   "scripts": {
-  "start": "node server.js",
-  "dev": "node --watch server.js"
-},
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
   "dependencies": {
     "dotenv": "^16.4.7",
     "express": "^4.21.2",
-    "groq-sdk": "^"
+    "groq-sdk": "^0.37.0"
   }
 }
