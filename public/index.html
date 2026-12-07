@@ -1,0 +1,196 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Study Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <h2>AI Study <span>Assistant</span></h2>
+        <div class="status">● AI Online</div>
+    </header>
+
+    <main class="container">
+        
+
+<section class="welcome">
+
+    <p class="badge">
+        ✦ YOUR PERSONAL AI LEARNING PARTNER
+    </p>
+
+    <h1 class="hero-title">
+        Learn Smarter.<br>
+        Grow <span>Faster with AI.</span>
+    </h1>
+
+    <p class="hero-description">
+        Your intelligent learning companion.
+        Solve doubts, generate notes, create quizzes
+        and transform the way you learn.
+    </p>
+
+    <div class="hero-actions">
+        <a href="#chatMessages" class="hero-btn">
+            Explore AI Tools <span>↗</span>
+        </a>
+
+        <span class="hero-caption">
+            ✦ Powered by Groq AI
+        </span>
+    </div>
+
+    <div class="hero-decoration">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="hero-glow"></div>
+        <span class="floating-symbol symbol-one">✦</span>
+        <span class="floating-symbol symbol-two">AI</span>
+        <span class="floating-symbol symbol-three">✧</span>
+    </div>
+
+</section>
+
+
+        <section class="chat-card">
+            <div class="chat-heading">
+                <h2>AI Doubt Solver</h2>
+                <p>Ask anything about your studies</p>
+            </div>
+
+            <div id="chatMessages" class="chat-messages">
+                <div class="message ai-message">
+                    Hello! 👋 I'm your AI Study Assistant. What would you like to learn today?
+                </div>
+            </div>
+
+            <div class="input-area">
+                <textarea id="userMessage" placeholder="Type your question here..."></textarea>
+                <button id="sendBtn">Send ↗</button>
+            </div>
+
+<div class="history-controls">
+    <span>Chat History</span>
+    <button id="clearHistoryBtn">Clear History</button>
+</div>
+
+            <p class="hint">Powered by Groq AI</p>
+        </section>
+        <section class="chat-card notes-card">
+    <div class="chat-heading">
+        <h2>AI Notes Generator</h2>
+        <p>Generate organized study notes for any topic</p>
+    </div>
+
+    <div class="notes-input">
+        <input
+            type="text"
+            id="notesTopic"
+            placeholder="Enter your study topic..."
+        >
+        <button id="generateNotesBtn">Generate Notes ↗</button>
+    </div>
+
+    <div id="notesResult" class="notes-result">
+        Your generated study notes will appear here.
+    </div>
+</section>
+
+<!-- AI Quiz Generator -->
+<section class="chat-card quiz-card">
+    <div class="chat-heading">
+        <h2>AI Quiz Generator</h2>
+        <p>Test your knowledge with AI-generated questions</p>
+    </div>
+
+    <div class="notes-input">
+        <input
+            type="text"
+            id="quizTopic"
+            placeholder="Enter your quiz topic..."
+        >
+        <button id="generateQuizBtn">Generate Quiz ↗</button>
+    </div>
+
+    <div id="quizResult" class="notes-result">
+        Your AI-generated quiz will appear here.
+    </div>
+</section>
+
+<!-- AI Summarizer -->
+<section class="chat-card summarizer-card">
+    <div class="chat-heading">
+        <h2>AI Summarizer</h2>
+        <p>Convert long text into short and clear summaries</p>
+    </div>
+
+    <div class="summarizer-input">
+        <textarea
+            id="summaryText"
+            placeholder="Paste your study content here..."
+        ></textarea>
+
+        <button id="summarizeBtn">Summarize ↗</button>
+    </div>
+
+    <div id="summaryResult" class="notes-result">
+        Your summarized content will appear here.
+    </div>
+</section>
+
+    </main>
+
+<!-- PREMIUM FOOTER -->
+
+<footer class="footer">
+    <div class="footer-content">
+        <h2>AI Study <span>Assistant</span></h2>
+
+        <p>
+            Learn Smarter. Grow Faster with AI.
+        </p>
+
+        <div class="footer-line"></div>
+
+        <p class="copyright">
+            © 2026 AI Study Assistant.
+            Built with ❤️ using AI.
+        </p>
+    </div>
+
+<!-- AI FLASHCARD GENERATOR -->
+
+<section class="chat-card flashcard-card">
+
+    <div class="chat-heading">
+        <h2>AI Flashcard Generator</h2>
+        <p>Learn faster with AI-powered flashcards</p>
+    </div>
+
+    <div class="notes-input">
+        <input
+            type="text"
+            id="flashcardTopic"
+            placeholder="Enter your study topic..."
+        >
+
+        <button id="generateFlashcardsBtn">
+            Generate Flashcards ↗
+        </button>
+    </div>
+
+    <div id="flashcardResult" class="notes-result">
+        Your flashcards will appear here.
+    </div>
+
+</section>
+
+</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
